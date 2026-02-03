@@ -1,0 +1,89 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="css/output.css" rel="stylesheet" />
+  </head>
+  <body>
+    <div class="h-screen w-screen grid grid-cols-1 md:grid-cols-2 grid-rows-6">
+      <!-- a classe pega a altura total da viewport -->
+      <!-- grid duas colunas e seis linnhas md: para telas medias(responsividade)  -->
+
+      <!-- imagem celuar-->
+
+      <div class="row-span-5 md:flex justify-end hidden">
+        <!-- ocupando 5 linhas display flex e alinhando-->
+        <img class="w-96" src="src/img/insta-img.png" alt="celular-instagram" />
+      </div>
+
+      <!-- formulario login-->
+      <div class="row-span-5 flex flex-col justify-center items-center gap-4">
+        <!--justify-center alinha no centro verticalmente e items-center alinha no centro horizontalmente-->
+        <form
+          action=""
+          class="w-80 flex flex-col justify-center items-center border border-gray-300 p-10 mb-4 grid-cols-1 px-10 py-4 gap-5">
+          <img class="w-52" src="src/img/insta-logo.png" alt="insta-logo" />
+
+          <input
+            class="py-2 pl-3 bg-slate-50 w-full border rounded-sm"
+            type="text"
+            placeholder="Numero de telefone , email , usuario" />
+          <!--py- padding vertical px- padding horizontal-->
+
+          <input
+            class="py-2 pl-3 border rounded-sm w-full bg-slate-50"
+            type="password"
+            placeholder="Senha" />
+
+          <button
+            class="bg-blue-400 w-full rounded-md text-slate-50 hover:bg-blue-300">
+            Entrar
+          </button>
+
+          <a class="text-blue-400 hover:text-blue-300">Logar com o facebook</a>
+          <a
+            class="text-blue-400 hover:text-blue-300 text-sm cursor-pointer"
+            href="#"
+            >Esqueceu a senha?</a
+          >
+        </form>
+
+        <!-- cadastrar-se -->
+        <div
+          class="border border-gray-300 w-80 flex justify-center items-center p-6">
+          <p>Não tem conta ? Cadastrar-se</p>
+        </div>
+
+        <!-- baixar app -->
+        <div class="flex justify-center items-center gap-2 mt-4">
+          <img class="h-10" src="src/img/apple.png" alt="app-store" />
+          <img class="h-10" src="src/img/google.png" alt="google-play" />
+        </div>
+      </div>
+    </div>
+
+    <!-- rodape -->
+    <div class="col-span-1 gap-2">
+      <ul class="flex flex-wrap gap-5 justify-center">
+        <li class="text-slate-600 text-sm">Meta</li>
+        <li class="text-sm">Sobre</li>
+        <li class="text-sm">Blog</li>
+        <li class="text-sm">Trabalhos</li>
+        <li class="text-sm">Ajuda</li>
+        <li class="text-sm">API</li>
+        <li class="text-sm">Privacidade</li>
+        <li class="text-sm">Termos</li>
+        <li class="text-sm">Localizaçao</li>
+        <li class="text-sm">Threads</li>
+        <li class="text-sm">Contact uploadin and non-user</li>
+        <li class="text-sm">meta verifed</li>
+      </ul>
+
+      <ul class="flex flex-wrap gap-5 justify-center">
+        <li class="text-slate-800">Brasil</li>
+        <li class="text-slate-600">© 2024 Instagram from Meta</li>
+      </ul>
+    </div>
+  </body>
+</html>
